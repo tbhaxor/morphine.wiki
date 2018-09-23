@@ -8,9 +8,3 @@ _Table of content_
     + [Minimal + Dependencies](https://github.com/tbhaxor/morphine/wiki/Templates#minimal--dependencies)
     + [Minimal + Executable](https://github.com/tbhaxor/morphine/wiki/Templates#minimal--executable)
     + [Minimal + Executable + Dependencies](https://github.com/tbhaxor/morphine/wiki/Templates#minimal--executable--dependencies)
-# Setup File Template
-Currently Morphine support 4 Templates
-+ [Mimimal](https://github.com/tbhaxor/morphine/wiki/Templates#minimal)
-+ [Minimal + Dependencies](https://github.com/tbhaxor/morphine/wiki/Templates#minimal--dependencies)
-+ [Minimal + Executable](https://github.com/tbhaxor/morphine/wiki/Templates#minimal--executable)
-+ [Minimal + Executable + Dependencies](https://github.com/tbhaxor/morphine/wiki/Templates#minimal--executable--dependencies)
